@@ -1,0 +1,1 @@
+Streams a gzipped package lockfile log, collapses adjacent duplicate hash entries, and prints unified diff hunks against the prior normalized line.
