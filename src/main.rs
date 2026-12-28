@@ -11,3 +11,5 @@ fn main() -> std::io::Result<()> {
     }
     Ok(())
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
